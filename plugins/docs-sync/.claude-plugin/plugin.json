@@ -1,0 +1,5 @@
+{
+  "name": "docs-sync",
+  "version": "1.0.0",
+  "description": "Tracks code changes and notifies when documentation in docs/current/ may need updating"
+}

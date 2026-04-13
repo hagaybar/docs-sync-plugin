@@ -1,0 +1,13 @@
+{
+  "name": "docs-sync",
+  "description": "Marketplace for docs-sync plugin - tracks code changes and notifies when documentation may need updating",
+  "owner": { "name": "hagaybar" },
+  "plugins": [
+    {
+      "name": "docs-sync",
+      "description": "Tracks code changes and notifies when documentation in docs/current/ may need updating",
+      "source": "./plugins/docs-sync",
+      "category": "development"
+    }
+  ]
+}

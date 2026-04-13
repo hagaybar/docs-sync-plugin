@@ -1,0 +1,19 @@
+{
+  "config": {
+    "docs_root": "docs",
+    "code_extensions": [".py", ".ts", ".tsx", ".js", ".jsx"],
+    "skip_prefixes": ["docs:", "chore:", "style:", "test:"]
+  },
+  "mappings": [
+    {
+      "doc": "architecture.md",
+      "globs": ["src/**", "app/**"],
+      "notes": "Project architecture and structure"
+    },
+    {
+      "doc": "api.md",
+      "globs": ["src/api/**", "app/api/**"],
+      "notes": "API endpoints and interfaces"
+    }
+  ]
+}

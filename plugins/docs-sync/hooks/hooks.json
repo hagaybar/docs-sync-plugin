@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "ROOT=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0; NOTIF=\"$ROOT/docs-sync/artifacts/.pending-notification\"; [ -s \"$NOTIF\" ] && cat \"$NOTIF\" && : > \"$NOTIF\"; exit 0",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
