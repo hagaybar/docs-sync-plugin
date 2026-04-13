@@ -11,7 +11,8 @@ Detect documentation drift after commits and sync docs with code changes.
 ## Setup
 
 1. Enable the plugin in Claude Code
-2. Run `/docs-sync:update-docs --init` in your project to create a topic map
+2. Run `/docs-sync:update-docs --init` in your project — this creates a topic map
+   and installs the git post-commit hook automatically
 3. Commit code as usual — the hook will alert you when docs may need updating
 
 ## Topic Map

@@ -29,8 +29,14 @@ When `--init` is passed:
 6. Present the proposed map to the user for approval.
 7. Write `docs-sync/topic-map.json` and create `docs-sync/artifacts/`.
 8. Add `docs-sync/artifacts/` to `.gitignore` if not already present.
-9. Report: "docs-sync initialized. The post-commit hook will now detect
-   documentation changes for this project."
+9. **Install the git post-commit hook** by running:
+   `python3 <plugin-dir>/scripts/install_hook.py`
+   where `<plugin-dir>` is the base directory for this skill (shown above the
+   skill title). The script auto-detects the correct hooks directory (respects
+   `core.hooksPath`), resolves `docs_sync_hook.py` relative to itself, and is
+   idempotent. Report the output to the user.
+10. Report: "docs-sync initialized. The post-commit hook will now detect
+    documentation changes for this project."
 
 ## Artifact-Driven Mode (default)
 
